@@ -37,6 +37,7 @@ A curated list of awesome Bulgarian language resources.
 * [Gliglish](https://gliglish.com/#bulgarian)
 * [Talkio.ai](https://www.talkio.ai/languages/bg-bg)
 * [Yourteacher.ai](https://yourteacher.ai)
+* [Vexia](https://www.getvexia.com/language/bulgarian)
 * [LinGo Play](https://www.lingo-play.com/en/learn-bulgarian-language) [\[app\]](https://play.google.com/store/apps/details?id=ru.ipartner.lingo)
 * [iVoca](https://ivoca.io/index-app-bulgarian.html) [\[app\]](https://play.google.com/store/apps/details?id=io.ivoca.conversationbulgarian)
 * [Lingohut](https://www.lingohut.com/en/l113/learn-bulgarian)
