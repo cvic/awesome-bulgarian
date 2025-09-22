@@ -29,6 +29,8 @@ A curated list of awesome Bulgarian language resources.
 * [LingQ Bulgarian](https://www.lingq.com/en/learn-bulgarian-online) [\[app\]](https://play.google.com/store/apps/details?id=com.linguist)
 * [Linguashop](https://www.linguashop.com/learn-bulgarian)
 * [Easy Bulgarian](https://www.easybulgarian.com)
+* [Lingua Verbum](https://linguaverbum.com)
+* [Phrasing](https://phrasing.app)
 * [Learn to speak Bulgarian through free news summaries every weekday](https://noospeak.com)
 * [Langbuddy.ai](https://langbuddy.ai/practice/bulgarian)
 * [Marvely.ai](https://www.marvely.ai/start)
